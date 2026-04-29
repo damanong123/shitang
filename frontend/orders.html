@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食堂点单系统 - 我的订单</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <h1>📝 我的订单</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="order-tabs">
+                <button class="order-tab active" data-status="all">全部</button>
+                <button class="order-tab" data-status="preparing">制作中</button>
+                <button class="order-tab" data-status="ready">已完成</button>
+                <button class="order-tab" data-status="completed">已结束</button>
+            </div>
+
+            <div id="ordersList" class="orders-list">
+            </div>
+
+            <div id="emptyOrders" class="empty-state" style="display: none;">
+                <div class="empty-icon">📝</div>
+                <h3>暂无订单</h3>
+                <p>快去菜单页点单吧</p>
+                <a href="menu.html" class="btn btn-primary">去点单</a>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="menu.html" class="nav-item">
+                <span class="nav-icon">📋</span>
+                <span class="nav-text">菜单</span>
+            </a>
+            <a href="orders.html" class="nav-item active">
+                <span class="nav-icon">📝</span>
+                <span class="nav-text">订单</span>
+            </a>
+            <a href="seats.html" class="nav-item">
+                <span class="nav-icon">🪑</span>
+                <span class="nav-text">座位</span>
+            </a>
+        </nav>
+    </div>
+
+    <div id="orderDetailModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>订单详情</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="orderDetailContent">
+            </div>
+        </div>
+    </div>
+
+    <div id="message" class="toast" style="display: none;"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/orders.js"></script>
+</body>
+</html>
