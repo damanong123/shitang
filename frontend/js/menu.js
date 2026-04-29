@@ -49,15 +49,20 @@ function renderMenu(items) {
                     <p class="menu-item-desc">${item.description}</p>
                     <div class="menu-item-footer">
                         <span class="menu-item-price">¥${item.price}</span>
-                        ${quantity > 0 ? `
-                            <div class="quantity-control">
-                                <button class="qty-btn qty-minus" data-id="${item.id}">-</button>
-                                <span class="qty-value">${quantity}</span>
-                                <button class="qty-btn qty-plus" data-id="${item.id}">+</button>
-                            </div>
-                        ` : `
-                            <button class="btn btn-primary btn-sm add-to-cart" data-id="${item.id}">加入购物车</button>
-                        `}
+                        <div class="menu-item-actions">
+                            ${quantity > 0 ? `
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" data-id="${item.id}">-</button>
+                                    <span class="qty-value">${quantity}</span>
+                                    <button class="qty-btn qty-plus" data-id="${item.id}">+</button>
+                                </div>
+                            ` : `
+                                <button class="btn btn-outline btn-sm add-to-cart" data-id="${item.id}">加入购物车</button>
+                            `}
+                            <button class="btn btn-primary btn-sm buy-now" data-id="${item.id}">
+                                🚀 立即购买
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -129,6 +134,24 @@ function setupMenuItemEvents() {
                 const newQuantity = cartItem ? cartItem.quantity + 1 : 1;
                 Cart.addItem(menuItem, 1);
                 filterMenu();
+            }
+        });
+    });
+
+    const buyNowBtns = document.querySelectorAll('.buy-now');
+    buyNowBtns.forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const itemId = this.dataset.id;
+            const menuItem = allMenuItems.find(item => item.id === itemId);
+            
+            if (menuItem) {
+                Cart.clear();
+                Cart.addItem(menuItem, 1);
+                showMessage(`${menuItem.name} 已准备好，正在进入结算...`);
+                setTimeout(() => {
+                    window.location.href = 'checkout.html';
+                }, 500);
             }
         });
     });

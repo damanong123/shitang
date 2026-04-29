@@ -17,9 +17,9 @@
     "seatNumber": 1,
     "address": null,
     "status": "preparing",
-    "traysReturned": false,
+    "traysReturned": true,
     "createdAt": "2026-04-29T11:56:55.013Z",
-    "updatedAt": "2026-04-29T11:56:55.013Z"
+    "updatedAt": "2026-04-29T12:10:54.334Z"
   },
   {
     "id": "649df923-b882-4a39-8a97-1b0bab253d14",
@@ -39,8 +39,52 @@
     "seatNumber": 2,
     "address": null,
     "status": "preparing",
-    "traysReturned": false,
+    "traysReturned": true,
     "createdAt": "2026-04-29T11:57:27.537Z",
-    "updatedAt": "2026-04-29T11:57:27.537Z"
+    "updatedAt": "2026-04-29T12:10:52.568Z"
+  },
+  {
+    "id": "9d3f15a4-1081-4509-be0d-bc9c91f30855",
+    "userId": "fc84327d-e5e4-469d-a437-2e498c9439f6",
+    "items": [
+      {
+        "menuId": "1",
+        "name": "红烧肉",
+        "price": 25,
+        "quantity": 1,
+        "subtotal": 25
+      }
+    ],
+    "totalPrice": 25,
+    "orderType": "dine-in",
+    "seatId": "3",
+    "seatNumber": 3,
+    "address": null,
+    "status": "ready",
+    "traysReturned": true,
+    "createdAt": "2026-04-29T12:10:49.402Z",
+    "updatedAt": "2026-04-29T12:10:53.363Z"
+  },
+  {
+    "id": "a4ffe8ec-e274-4d46-8030-e2530abd119e",
+    "userId": "fc84327d-e5e4-469d-a437-2e498c9439f6",
+    "items": [
+      {
+        "menuId": "2",
+        "name": "宫保鸡丁",
+        "price": 22,
+        "quantity": 1,
+        "subtotal": 22
+      }
+    ],
+    "totalPrice": 22,
+    "orderType": "dine-in",
+    "seatId": "3",
+    "seatNumber": 3,
+    "address": null,
+    "status": "ready",
+    "traysReturned": true,
+    "createdAt": "2026-04-29T12:11:02.875Z",
+    "updatedAt": "2026-04-29T12:11:06.243Z"
   }
 ]

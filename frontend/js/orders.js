@@ -76,12 +76,17 @@ function renderOrders() {
                 </div>
                 <div class="order-card-footer">
                     <button class="btn btn-outline btn-sm view-detail" data-id="${order.id}">查看详情</button>
-                    ${order.orderType === 'dine-in' && order.status === 'completed' && !order.traysReturned ? `
-                        <button class="btn btn-primary btn-sm return-trays" data-id="${order.id}">归还餐盘</button>
-                    ` : ''}
-                    ${order.orderType === 'dine-in' && order.traysReturned ? `
-                        <span class="trays-returned">✓ 餐盘已归还</span>
-                    ` : ''}
+                    ${order.orderType === 'dine-in' ? (order.traysReturned ? `
+                        <div class="tray-status returned" data-id="${order.id}">
+                            <span class="tray-icon">✓</span>
+                            <span>餐盘已归还</span>
+                        </div>
+                    ` : `
+                        <button class="tray-status not-returned btn-return-trays" data-id="${order.id}">
+                            <span class="tray-icon">⚠</span>
+                            <span>归还餐盘</span>
+                        </button>
+                    `) : ''}
                 </div>
             </div>
         `;
@@ -112,13 +117,12 @@ function setupOrderEvents() {
         });
     });
 
-    const returnTraysBtns = document.querySelectorAll('.return-trays');
+    const returnTraysBtns = document.querySelectorAll('.btn-return-trays');
     returnTraysBtns.forEach(btn => {
         btn.addEventListener('click', async function() {
             const orderId = this.dataset.id;
             this.disabled = true;
-            this.textContent = '处理中...';
-
+            
             try {
                 await api.orders.returnTrays(orderId);
                 showMessage('餐盘已归还，座位已释放');
@@ -126,7 +130,6 @@ function setupOrderEvents() {
             } catch (error) {
                 showMessage(error.message || '操作失败，请重试', 'error');
                 this.disabled = false;
-                this.textContent = '归还餐盘';
             }
         });
     });

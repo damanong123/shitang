@@ -439,6 +439,12 @@ body {
     margin-top: 12px;
 }
 
+.menu-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
 .menu-item-price {
     font-size: 18px;
     font-weight: 600;
@@ -925,9 +931,43 @@ body {
     border-top: 1px solid var(--secondary-color);
 }
 
-.trays-returned {
+.tray-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: var(--radius);
     font-size: 13px;
-    color: var(--success-color);
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tray-status.not-returned {
+    background: var(--error-color);
+    color: var(--white);
+}
+
+.tray-status.not-returned:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+.tray-status.not-returned:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.tray-status.returned {
+    background: var(--success-color);
+    color: var(--white);
+    cursor: default;
+}
+
+.tray-icon {
+    font-size: 14px;
 }
 
 .modal {

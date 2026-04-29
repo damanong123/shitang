@@ -216,7 +216,7 @@ app.post('/api/orders', (req, res) => {
     seatId: orderType === 'dine-in' ? seatId : null,
     seatNumber: orderType === 'dine-in' ? req.body.seatNumber : null,
     address: orderType === 'delivery' ? address : null,
-    status: 'preparing',
+    status: 'ready',
     traysReturned: false,
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString()
