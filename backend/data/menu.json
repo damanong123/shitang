@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "红烧肉",
+    "price": 25,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E7%BA%A2%E7%83%A7%E8%82%89%20%E4%B8%AD%E5%9B%BD%E8%8F%9C%E7%B3%BB%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "经典家常菜，肥而不腻",
+    "available": true
+  },
+  {
+    "id": "2",
+    "name": "宫保鸡丁",
+    "price": 22,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81%20%E5%B7%9D%E8%8F%9C%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "香辣可口，花生酥脆",
+    "available": true
+  },
+  {
+    "id": "3",
+    "name": "清蒸鱼",
+    "price": 35,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E6%B8%85%E8%92%B8%E9%B1%BC%20%E6%B8%85%E6%B7%A1%E5%8F%A3%E5%91%B3%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "肉质鲜嫩，清淡可口",
+    "available": true
+  },
+  {
+    "id": "4",
+    "name": "麻婆豆腐",
+    "price": 18,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90%20%E5%B7%9D%E8%8F%9C%20%E8%BE%A3%E8%BE%A3%E7%9A%84%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "麻辣鲜香，下饭神器",
+    "available": true
+  },
+  {
+    "id": "5",
+    "name": "西红柿炒蛋",
+    "price": 15,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E8%A5%BF%E7%BA%A2%E6%9F%BF%E6%89%93%E8%9B%8B%20%E5%AE%B6%E5%B8%B8%E8%8F%9C%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "酸甜可口，营养丰富",
+    "available": true
+  },
+  {
+    "id": "6",
+    "name": "酸辣土豆丝",
+    "price": 12,
+    "category": "热菜",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D%20%E5%AE%B6%E5%B8%B8%E8%8F%9C%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "酸辣开胃，口感爽脆",
+    "available": true
+  },
+  {
+    "id": "7",
+    "name": "米饭",
+    "price": 2,
+    "category": "主食",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E7%99%BD%E7%B1%B3%E9%A5%AD%20%E4%B8%BB%E9%A3%9F%20%E7%B2%BE%E7%BE%8E%E8%8F%9C%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "香喷喷的白米饭",
+    "available": true
+  },
+  {
+    "id": "8",
+    "name": "紫菜蛋花汤",
+    "price": 8,
+    "category": "汤类",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4%20%E6%B1%A4%E7%B1%BB%20%E6%B8%85%E6%B7%A1%E6%B1%A4%E5%93%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "清淡鲜美，营养丰富",
+    "available": true
+  },
+  {
+    "id": "9",
+    "name": "可乐",
+    "price": 5,
+    "category": "饮料",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%8F%AF%E4%B9%90%20%E9%A5%AE%E6%96%99%20%E5%86%B0%E5%87%89%E9%A5%AE%E6%96%99%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "冰爽可口，解渴神器",
+    "available": true
+  },
+  {
+    "id": "10",
+    "name": "橙汁",
+    "price": 8,
+    "category": "饮料",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E6%A9%99%E6%B1%81%20%E6%9E%9C%E6%B1%81%20%E9%B2%9C%E6%91%98%E6%A9%99%E6%B1%81%E6%91%84%E5%BD%B1&image_size=square_hd",
+    "description": "鲜榨橙汁，维生素C满满",
+    "available": true
+  }
+]

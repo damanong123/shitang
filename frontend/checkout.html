@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食堂点单系统 - 结算</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <button id="backBtn" class="btn btn-outline btn-sm">← 返回</button>
+                <h1>📝 确认订单</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="section">
+                <h3 class="section-title">配送方式</h3>
+                <div class="order-type-selector">
+                    <label class="order-type-option" id="dineInOption">
+                        <input type="radio" name="orderType" value="dine-in" checked>
+                        <div class="type-card">
+                            <div class="type-icon">🍽️</div>
+                            <div class="type-info">
+                                <h4>堂食</h4>
+                                <p>在食堂用餐，需选择座位</p>
+                            </div>
+                        </div>
+                    </label>
+                    <label class="order-type-option" id="deliveryOption">
+                        <input type="radio" name="orderType" value="delivery">
+                        <div class="type-card">
+                            <div class="type-icon">🚗</div>
+                            <div class="type-info">
+                                <h4>外卖</h4>
+                                <p>送餐到家，需填写地址</p>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="section" id="seatSection">
+                <h3 class="section-title">选择座位</h3>
+                <div class="seat-info">
+                    <span>当前可用座位：<strong id="availableSeats">0</strong> / 10</span>
+                    <a href="seats.html" class="btn btn-outline btn-sm">查看座位图</a>
+                </div>
+                <div id="seatList" class="seat-selector">
+                </div>
+                <div class="selected-seat-info" id="selectedSeatInfo" style="display: none;">
+                    <span>已选座位：<strong id="selectedSeatNumber">-</strong> 号桌</span>
+                </div>
+            </div>
+
+            <div class="section" id="addressSection" style="display: none;">
+                <h3 class="section-title">配送地址</h3>
+                <div class="form-group">
+                    <label for="address">收货地址</label>
+                    <textarea id="address" name="address" placeholder="请输入详细地址，如：宿舍3号楼301室" rows="3"></textarea>
+                    <small class="form-text">地址不做字符校验，可以包含数字、中文等任何字符</small>
+                </div>
+                <div id="savedAddress" style="display: none;">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="useDefaultAddress">
+                        <span>使用默认地址</span>
+                    </label>
+                    <div id="defaultAddressText" class="default-address"></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">订单详情</h3>
+                <div id="orderItems" class="order-items">
+                </div>
+            </div>
+
+            <div class="order-summary">
+                <div class="summary-row">
+                    <span>商品总计</span>
+                    <span id="subtotal">¥0</span>
+                </div>
+                <div class="summary-row total">
+                    <span>应付金额</span>
+                    <span id="totalPrice">¥0</span>
+                </div>
+                <button id="submitOrderBtn" class="btn btn-primary btn-lg btn-block">确认下单</button>
+            </div>
+        </main>
+    </div>
+
+    <div id="message" class="toast" style="display: none;"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

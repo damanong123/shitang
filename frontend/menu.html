@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食堂点单系统 - 菜单</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <h1>🍜 食堂菜单</h1>
+            </div>
+            <div class="header-right">
+                <span id="userInfo" class="user-info"></span>
+                <button id="logoutBtn" class="btn btn-outline btn-sm">退出</button>
+                <button id="cartBtn" class="btn btn-primary btn-sm">
+                    🛒 购物车 <span id="cartCount" class="cart-count">0</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">全部</button>
+                <button class="category-btn" data-category="热菜">热菜</button>
+                <button class="category-btn" data-category="主食">主食</button>
+                <button class="category-btn" data-category="汤类">汤类</button>
+                <button class="category-btn" data-category="饮料">饮料</button>
+            </div>
+
+            <div id="menuList" class="menu-grid">
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="menu.html" class="nav-item active">
+                <span class="nav-icon">📋</span>
+                <span class="nav-text">菜单</span>
+            </a>
+            <a href="orders.html" class="nav-item">
+                <span class="nav-icon">📝</span>
+                <span class="nav-text">订单</span>
+            </a>
+            <a href="seats.html" class="nav-item">
+                <span class="nav-icon">🪑</span>
+                <span class="nav-text">座位</span>
+            </a>
+        </nav>
+    </div>
+
+    <div id="message" class="toast" style="display: none;"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
