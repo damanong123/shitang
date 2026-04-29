@@ -1,0 +1,46 @@
+[
+  {
+    "id": "0cde0cb3-478c-47b1-87ee-fdabcbade252",
+    "userId": "fc84327d-e5e4-469d-a437-2e498c9439f6",
+    "items": [
+      {
+        "menuId": "1",
+        "name": "红烧肉",
+        "price": 25,
+        "quantity": 1,
+        "subtotal": 25
+      }
+    ],
+    "totalPrice": 25,
+    "orderType": "dine-in",
+    "seatId": "1",
+    "seatNumber": 1,
+    "address": null,
+    "status": "preparing",
+    "traysReturned": false,
+    "createdAt": "2026-04-29T11:56:55.013Z",
+    "updatedAt": "2026-04-29T11:56:55.013Z"
+  },
+  {
+    "id": "649df923-b882-4a39-8a97-1b0bab253d14",
+    "userId": "fc84327d-e5e4-469d-a437-2e498c9439f6",
+    "items": [
+      {
+        "menuId": "1",
+        "name": "红烧肉",
+        "price": 25,
+        "quantity": 1,
+        "subtotal": 25
+      }
+    ],
+    "totalPrice": 25,
+    "orderType": "dine-in",
+    "seatId": "2",
+    "seatNumber": 2,
+    "address": null,
+    "status": "preparing",
+    "traysReturned": false,
+    "createdAt": "2026-04-29T11:57:27.537Z",
+    "updatedAt": "2026-04-29T11:57:27.537Z"
+  }
+]
